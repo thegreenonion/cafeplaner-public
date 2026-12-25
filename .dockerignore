@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.next
+out
+.env
+.env.local
+.DS_Store
+
+.env*
+uploads
+mysql_data
+*.log
